@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Send to ChatGPT (via URL)",
+  "version": "1.0",
+  "description": "選択したテキストをURLクエリとしてChatGPTに送る。",
+  "permissions": ["contextMenus", "tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "48": "icons/icon16.png"
+  }
+}
